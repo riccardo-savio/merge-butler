@@ -1,0 +1,6 @@
+{
+  "version": "19.5.1",
+  "revision": "0a1b2c3d4e5",
+  "kas": {"enabled": false, "externalUrl": null, "externalK8sProxyUrl": null, "version": null},
+  "enterprise": false
+}

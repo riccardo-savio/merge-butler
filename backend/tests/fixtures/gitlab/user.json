@@ -1,0 +1,16 @@
+{
+  "id": 101,
+  "username": "jdoe",
+  "public_email": "",
+  "name": "Jane Doe",
+  "state": "active",
+  "locked": false,
+  "avatar_url": "https://gitlab.test/uploads/-/system/user/avatar/101/avatar.png",
+  "web_url": "https://gitlab.test/jdoe",
+  "created_at": "2021-03-01T09:00:00.000+01:00",
+  "bio": "",
+  "bot": false,
+  "is_admin": false,
+  "two_factor_enabled": true,
+  "external": false
+}
