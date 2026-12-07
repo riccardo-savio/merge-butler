@@ -1,5 +1,7 @@
 # MaRa
 
+[![CI](https://github.com/riccardo-savio/merge-butler/actions/workflows/ci.yml/badge.svg)](https://github.com/riccardo-savio/merge-butler/actions/workflows/ci.yml)
+
 Servizio locale (daemon + dashboard) che osserva le Merge Request di cui sono autore su
 GitLab (gitlab.com o self-managed) e lancia sessioni headless di un agente di coding (Pi o Claude Code) per sistemare CI fallite e thread di
 review. Specifica completa: [`SPEC.md`](./SPEC.md).
