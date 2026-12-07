@@ -227,3 +227,7 @@ la risoluzione (`git show --remerge-diff`), non ciò che arriva dal target; poi 
 | Group/project | Job: Read, Update | log dei job, retry dei job infrastrutturali |
 | Group/project | Branch: Read, Protected Branch: Read | head dei branch, branch protetti |
 | Group/project | Member: Read | autori fidati |
+
+## Licenza
+
+[MIT](./LICENSE)
